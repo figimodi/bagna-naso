@@ -10,7 +10,7 @@ Parametri di stile & OG 1,044--1,052; FG 1,008--1,012; IBU 8--20; SRM 2--4; ABV 
 Volume in fermentatore & \SI{17}{\liter} ($4 + 4 + \SI{9}{\liter}$) \\
 Volume di riferimento ricetta & \SI{23}{\liter} (ricetta di partenza, scalata a \SI{17}{\liter}) \\
 Efficienza & $\varepsilon = 0{,}78$ usata in pianificazione (cotta \#1); \textbf{misurata: $\varepsilon = 0{,}63$} \\
-Costo ingredienti & 32,06\,\texteuro\ + zucchero di priming \textcolor{red}{Da definire} (1,89\,\texteuro/L su \SI{17}{\liter}, escluso lo zucchero; esclusa la bottiglia; incluso mezzo barattolo di sanificante) \\
+Costo ingredienti & 32,26\,\texteuro\ (1,90\,\texteuro/L su \SI{17}{\liter}; esclusa la bottiglia; incluso mezzo barattolo di sanificante) \\
 Carbonazione obiettivo & $v_t = \SI{3,0}{\vol}$ (BJCP 24A: \emph{high carbonation}, senza valore numerico; scelto prudente per bottiglie da \SI{33}{\centi\liter}) \\
 \bottomrule
 \end{tabularx}
@@ -23,13 +23,13 @@ Grandezza & Obiettivo & Misurato & Note \\
 $V_{pb}$ [\si{\liter}] & 20 & 18 & a freddo. $V_{fer} + V_l$: $V_l = \SI{1}{\liter}$ misurato ($18 - 17$), contro i \SI{3}{\liter} di cotta \#1 (bollitore inclinato) \\
 $OG$ & 1,047 & 1,042 & misurato a \SI{19}{\celsius} (lettura effettiva, offset del nuovo densimetro già applicato); $GU_{pb} = 42$, sotto l'obiettivo. Pre-bollitura: 1,035 a \SI{22}{\liter} caldi (lettura 1,032 a \SI{32}{\celsius}, più correzione $+3{,}1$). Range dello stile 1,044--1,052 \\
 $P_{tot}$ [pt$\cdot$L] & 940 & 756 & misurato: $42 \cdot 18$ (obiettivo $47 \cdot 20$) \\
-$FG$ & 1,012 & \textcolor{red}{Da definire} & $A_{app} = 0{,}75$ (limite superiore dichiarato del lievito); con $OG = 1{,}042$ la FG attesa è $\approx 1{,}011$; range dello stile 1,008--1,012 \\
+$FG$ & 1,012 & 1,014 & sopra il range dello stile (1,008--1,012); $A_{app} = (OG-FG)/(OG-1) \approx 0{,}67$, sotto il limite superiore dichiarato del lievito (75\,\%) \\
 $IBU$ & $\approx 17$ & $\approx 19$ & ricetta: $\approx 17$ a \SI{20}{\liter}. Misurato: stima con \SI{18}{\liter} (Bobek $14{,}0$ + Saaz $4{,}7$), utilizzi teorici, non misura diretta; dentro il range dello stile (8--20) \\
-$ABV$ [\si{\percent}] & $\approx 4{,}6$ & \textcolor{red}{Da definire} & prima del priming; $ABV = 131{,}25\,(OG-FG)$. Con $OG = 1{,}042$ e FG attesa $1{,}011$: $\approx 4{,}1$\,\% prima del priming, sotto il minimo di stile. Dopo il priming $\approx 4{,}7$\,\% \\
+$ABV$ [\si{\percent}] & $\approx 4{,}6$ & 3,7 / $\sim$4,2 & prima / dopo il priming; $ABV = 131{,}25\,(OG-FG) = 131{,}25\,(1{,}042 - 1{,}014) \approx 3{,}7$\,\%, sotto il minimo di stile (4,5\,\%); dopo il priming ($\Delta ABV_p \approx 0{,}5$\,\%) $\approx 4{,}2$\,\% \\
 \bottomrule
 \end{tabularx}
 
-\noindent \textbf{Nota:} con $A_{app} = 0{,}75$ il FG cade sul limite superiore del range. Se la FG reale risulta più alta, l'ABV scende sotto 4,5\,\%: in quel caso la prossima cotta va alzata di OG. Con l'OG reale ($1{,}042$) l'ABV atteso prima del priming è già sotto 4,5\,\%: la FG va misurata.
+\noindent \textbf{Nota:} FG misurata $1{,}014$ ($A_{app} \approx 0{,}67$), sopra il range dello stile e sopra la FG attesa con $A_{app}=0{,}75$ ($1{,}011$). Con $OG = 1{,}042$ l'ABV prima del priming è $3{,}7$\,\%, sotto il minimo di stile: per la prossima cotta va alzata l'OG.
 
 % ---------------------------------------------------------------------
 \subsection*{Ricetta di partenza e modifiche}
@@ -162,11 +162,11 @@ Aggiunte & \SI{0}{\minute}: Bobek \SI{20}{\gram} (60 min) \\
 \subsubsection*{Fermentazione}
 \begin{tabularx}{\linewidth}{@{}lX@{}}
 \toprule
-Fase 1 & \SI{19}{\celsius} per 7 gg (fermentazione principale; range effettivo da termostato \SI{18}{}--\SI{19}{\celsius}) \\
+Fase 1 & \SI{19}{\celsius} per 6 gg (fermentazione principale; range effettivo da termostato \SI{18}{}--\SI{19}{\celsius}) \\
 Fase 2 & \SI{22}{\celsius} per 7 gg (fine fermentazione, riassorbimento del diacetile; range termostato \SIrange{21}{22}{\celsius}) \\
 Temperatura massima $T_f^{max}$ & \SI{22}{\celsius} (range lievito \SIrange{18}{25}{\celsius}) \\
-Durata totale & 14 gg, poi imbottigliamento \\
-Misurato & \textcolor{red}{Da definire} \\
+Durata totale & 13 gg, poi imbottigliamento \\
+Misurato & $FG = 1{,}014$ \\
 \bottomrule
 \end{tabularx}
 
@@ -175,10 +175,11 @@ Misurato & \textcolor{red}{Da definire} \\
 \toprule
 Volume CO$_2$ obiettivo $v_t$ & \SI{3,0}{\vol} \\
 CO$_2$ residua $v_r(T_f^{max} = \SI{22}{\celsius})$ & \SI{0,80}{\vol} (tabella del formulario) \\
-Zucchero & $c_s = 3{,}86\,(3{,}0 - 0{,}80) \approx \SI{8,5}{\gram\per\liter}$ (saccarosio) \\
-$\Delta ABV_p = 0{,}0648\, c_s$ & $\approx 0{,}6$\,\% v/v (ABV finale $\approx 4{,}1 + 0{,}6 \approx 4{,}7$\,\%) \\
-Volume da imbottigliare $V_b$ & \textcolor{red}{Da definire} [\si{\liter}] \\
-Massa di zucchero $m_s = c_s V_b$ & \textcolor{red}{Da definire} [\si{\gram}] \\
+Soluzione & \SI{145}{\gram} di saccarosio in \SI{250}{\milli\liter} d'acqua, portata a bollore: volume finale misurato \SI{300}{\milli\liter} $\Rightarrow \gamma \approx \SI{0,483}{\gram\per\milli\liter}$ \\
+Volume imbottigliato $V_b$ & \SI{15,52}{\liter} ($44 \times \SI{33}{\centi\liter} + 2 \times \SI{50}{\centi\liter}$) \\
+Dose & \SI{5,5}{\milli\liter} per bottiglia da \SI{33}{\centi\liter}; \SI{8,5}{\milli\liter} per bottiglia da \SI{50}{\centi\liter} \\
+Priming & $c_s \approx \SI{8,1}{\gram\per\liter}$ (\SI{33}{\centi\liter}) / $\approx \SI{8,2}{\gram\per\liter}$ (\SI{50}{\centi\liter}) $\Rightarrow v_{tot} \approx \SI{2,9}{\vol}$, $\Delta ABV_p \approx 0{,}5$\,\% \\
+Soluzione residua & $\approx \SI{41}{\milli\liter}$ non utilizzati (coerente con $V_b = \SI{15,52}{\liter}$) \\
 \bottomrule
 \end{tabularx}
 
@@ -189,5 +190,5 @@ Massa di zucchero $m_s = c_s V_b$ & \textcolor{red}{Da definire} [\si{\gram}] \\
   \item \textbf{Efficienza misurata $\varepsilon = 0{,}63$ contro $0{,}78$.} Le stime di estratto per frumento e avena sono corrette, quindi il mosto conferma il volume misurato: $1{,}035 \cdot \SI{22}{\liter}$ caldi corrispondono a circa \SI{21,2}{\liter} freddi ($0{,}962$), cioè circa $741$ pt$\cdot$L, contro $756$ pt$\cdot$L post-bollitura. Le masse di malto sono corrette, quindi il deficit sta nell'ammostamento, non nelle misure di fine bollitura. Cause da verificare, in quest'ordine: (a) pH di ammostamento: misurato con cartine sia per il mash sia per lo sparge, tra 5 e 6; l'acqua ha $\mathrm{HCO_3^-} = 113$\,mg/L e il mash non è acidificato; (b) macinatura grossa; (c) temperatura o durata delle pause.
   \item \textbf{Sensibilità al volume.} $\varepsilon$ dipende direttamente dal volume post-bollitura: con \SI{20}{\liter} invece di \SI{18}{\liter} l'efficienza sarebbe circa $0{,}70$. Il volume post-bollitura è stato misurato a freddo, alla stessa temperatura del travaso in fermentatore.
   \item \textbf{Densimetro.} Il nuovo strumento legge $1{,}001$ in acqua distillata: errore $+0{,}001$, quindi $\delta = -0{,}001$ da sommare alle letture. Il valore $\delta = +0{,}005$ del vecchio strumento non si applica più.
-  \item \textbf{ABV.} Con OG $1{,}042$ e FG attesa $1{,}011$, l'ABV prima del priming è circa $4{,}1$\,\%, sotto il minimo di stile. Per la prossima cotta alzare l'OG.
+  \item \textbf{ABV e attenuazione.} Con $OG = 1{,}042$ e $FG = 1{,}014$ ($A_{app} \approx 0{,}67$), l'ABV prima del priming è $3{,}7$\,\% ($\approx 4{,}2$\,\% dopo), sotto il minimo di stile (4,5\,\%). La FG è più alta dell'attesa ($1{,}011$ con $A_{app}=0{,}75$): per la prossima cotta alzare l'OG e verificare le cause della bassa attenuazione.
 \end{itemize}
