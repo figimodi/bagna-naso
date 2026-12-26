@@ -4,13 +4,13 @@
 
 \begin{tabularx}{\linewidth}{@{}lX@{}}
 \toprule
-Data cotta & \textcolor{red}{TBD} \\
+Data cotta & 27/12/2026 \\
 Stile & Saison (BJCP 2021, 25B, p.~51) \\
 Parametri di stile & OG 1,048--1,065; FG 1,002--1,008; IBU 20--35; SRM 5--14 (pale); ABV 5,0--7,0\,\% (standard) \\
-Volume in fermentatore & \textcolor{red}{TBD}\,\si{\liter} \\
+Volume in fermentatore & \SI{17}{\liter} ($9 + 4 + \SI{4}{\liter}$) \\
 Imbottigliamento & \textcolor{red}{TBD} \\
-Efficienza & pianificata $\varepsilon = \textcolor{red}{TBD}$; misurata $\varepsilon = \textcolor{red}{TBD}$ \\
-Costo ingredienti & \textcolor{red}{TBD}\,\texteuro\ \\
+Efficienza & pianificata $\varepsilon = 0{,}70$; misurata $\varepsilon = \textcolor{red}{TBD}$ \\
+Costo ingredienti & \textcolor{red}{TBD} \\
 Densimetro & nuovo strumento: $SG = SG_{letta} - 0{,}001$ (offset già applicato, come cotta \#2) \\
 \bottomrule
 \end{tabularx}
@@ -20,12 +20,12 @@ Densimetro & nuovo strumento: $SG = SG_{letta} - 0{,}001$ (offset già applicato
 \toprule
 Grandezza & Obiettivo & Misurato & Note \\
 \midrule
-$V_{pb}$ [\si{\liter}] & \textcolor{red}{TBD} & \textcolor{red}{TBD} & $V_{fer} + V_l$ \\
-$OG$ & \textcolor{red}{TBD} & \textcolor{red}{TBD} & \\
-$P_{tot}$ [pt$\cdot$L] & \textcolor{red}{TBD} & \textcolor{red}{TBD} & $GU_{pb} \cdot V_{pb}$ \\
-$FG$ & \textcolor{red}{TBD} & \textcolor{red}{TBD} & \\
-$IBU$ & \textcolor{red}{TBD} & \textcolor{red}{TBD} & \\
-$ABV$ [\si{\percent}] & \textcolor{red}{TBD} & \textcolor{red}{TBD} & prima del priming; $ABV = 131{,}25\,(OG-FG)$ \\
+$V_{pb}$ [\si{\liter}] & 20 & \textcolor{red}{TBD} & $V_{fer} + V_l$, con $V_l = \SI{3}{\liter}$ \\
+$OG$ & 1,055 & \textcolor{red}{TBD} & $GU_{pb} = 55$; $P_{tot} = 1100$ pt$\cdot$L \\
+$P_{tot}$ [pt$\cdot$L] & 1100 & \textcolor{red}{TBD} & $GU_{pb} \cdot V_{pb} = 55 \cdot 20$ \\
+$FG$ & 1,005 & \textcolor{red}{TBD} & $A_{app} = 0{,}90$ (BE-134) \\
+$IBU$ & 32 & \textcolor{red}{TBD} & \\
+$ABV$ [\si{\percent}] & 6,6 & \textcolor{red}{TBD} & prima del priming; $ABV = 131{,}25\,(OG-FG) = 131{,}25 \cdot 0{,}050$ \\
 \bottomrule
 \end{tabularx}
 
@@ -37,9 +37,13 @@ $ABV$ [\si{\percent}] & \textcolor{red}{TBD} & \textcolor{red}{TBD} & prima del 
 \toprule
 Malto & Massa [\si{\kilo\gram}] & \% \\
 \midrule
-\textcolor{red}{TBD} & \textcolor{red}{TBD} & \textcolor{red}{TBD} \\
+Château Pilsner & 3,51 & 67,0 \\
+IREKS Pilsner & 0,65 & 12,4 \\
+Château Wheat Blanc & 0,60 & 11,5 \\
+Château Arôme & 0,30 & 5,7 \\
+Torrified Wheat (frumento non maltato) & 0,18 & 3,4 \\
 \midrule
-Totale & \textcolor{red}{TBD} & 100,0 \\
+Totale & 5,24 & 100,0 \\
 \bottomrule
 \end{tabularx}
 
@@ -48,16 +52,23 @@ Totale & \textcolor{red}{TBD} & 100,0 \\
 \toprule
 Luppolo & Forma & $a$ [\si{\percent}] & Massa [\si{\gram}] & Aggiunta & $IBU_i$ \\
 \midrule
-\textcolor{red}{TBD} & \textcolor{red}{TBD} & \textcolor{red}{TBD} & \textcolor{red}{TBD} & \textcolor{red}{TBD} & \textcolor{red}{TBD} \\
+Bobek & pellet & 4,2 & 40 & \SI{60}{\minute} & 25,8 \\
+Hersbrucker & pellet & 4,1 & 15 & \SI{15}{\minute} & 4,7 \\
+Saaz & pellet & 3,5 & 25 & +\SI{10}{\minute} dopo fine bollitura & 2,2 \\
+\midrule
+Totale & & & 80 & & 32,7 \\
 \bottomrule
 \end{tabularx}
+
+\noindent IBU calcolati con $V_{pb} = \SI{20}{\liter}$, $C_g = 1{,}025$ (OG 1,055), utilizzi pellet $U = 0{,}30$ (60 min), $U = 0{,}15$ (15 min), $U \approx 0{,}05$ (10 min in steep post-bollitura).
 
 \subsubsection*{Altri ingredienti}
 \begin{tabularx}{\linewidth}{@{}Xcr@{}}
 \toprule
 Ingrediente & Aggiunta & Quantità [\si{\gram}] \\
 \midrule
-\textcolor{red}{TBD} & \textcolor{red}{TBD} & \textcolor{red}{TBD} \\
+Arancia amara (buccia essiccata) & \SI{10}{\minute} & 10 \\
+Pepe & \SI{5}{\minute} & 5 \\
 \bottomrule
 \end{tabularx}
 
@@ -65,7 +76,7 @@ Ingrediente & Aggiunta & Quantità [\si{\gram}] \\
 \begin{tabularx}{\linewidth}{@{}lX@{}}
 \toprule
 Ceppo & Fermentis SafAle BE-134 Belgian Saison Ale \\
-Quantità & \SI{22}{\gram} ($2 \times \SI{11}{\gram}$) $\;\to\; q_y = \textcolor{red}{TBD}\,\si{\gram\per\liter}$ \\
+Quantità & \SI{11}{\gram} (1 bustina) $\;\to\; q_y = \SI{0,65}{\gram\per\liter}$ \\
 Attenuazione dichiarata & 89--93\,\% (usata 90\,\% per il calcolo di FG) \\
 Range temperatura & 18--\SI{28}{\celsius} \\
 \bottomrule
@@ -76,12 +87,15 @@ Range temperatura & 18--\SI{28}{\celsius} \\
 \toprule
  & Rocchetta [\si{\liter}] & Lauretana [\si{\liter}] & Totale [\si{\liter}] \\
 \midrule
-Mash   & \textcolor{red}{TBD} & \textcolor{red}{TBD} & \textcolor{red}{TBD} \\
-Sparge & \textcolor{red}{TBD} & \textcolor{red}{TBD} & \textcolor{red}{TBD} \\
+Mash   & 11,0 & 7,5 & 18,5 \\
+Sparge & 6,5 & 4,0 & 10,5 \\
 \midrule
-Totale & \textcolor{red}{TBD} & \textcolor{red}{TBD} & \textcolor{red}{TBD} \\
+Totale & 17,5 & 11,5 & 29,0 \\
 \bottomrule
 \end{tabularx}
+
+\medskip
+\noindent Miscela $\approx$ 60\,\% Rocchetta / 40\,\% Lauretana. Volumi arrotondati al \SI{0,5}{\liter} più vicino.
 
 % ---------------------------------------------------------------------
 \subsection*{Processo}
@@ -89,11 +103,11 @@ Totale & \textcolor{red}{TBD} & \textcolor{red}{TBD} & \textcolor{red}{TBD} \\
 \subsubsection*{Volumi}
 \begin{tabularx}{\linewidth}{@{}lX@{}}
 \toprule
-Volume totale acqua & $V_{tot} = V_{fer} + V_l + V_{evp} + V_{abs}$ \\
-Assorbimento trebbie & $\eta = \textcolor{red}{TBD}\,\si{\liter\per\kilo\gram} \Rightarrow V_{abs} = \textcolor{red}{TBD}$ \\
-Evaporazione & $\sigma = \SI{3}{\liter\per\hour}$ per \SI{60}{\minute} (misurata, cotta \#1) \\
-Rapporto di mash $R$ & $\SI{3,5}{\liter\per\kilo\gram} \Rightarrow V_m = \textcolor{red}{TBD}$ \\
-Volume sparge & $V_{sp} = V_{tot} - V_m$ \\
+Volume totale acqua & $V_{tot} = V_{fer} + V_l + V_{evp} + V_{abs} = 17 + 3 + 3 + 5{,}9 \approx \SI{28,9}{\liter}$ (arrotondato a \SI{29,0}{\liter}) \\
+Assorbimento trebbie & $\eta = \SI{1,125}{\liter\per\kilo\gram} \Rightarrow V_{abs} \approx \SI{5,9}{\liter}$ (su \SI{5,24}{\kilo\gram}) \\
+Evaporazione & $\sigma = \SI{3}{\liter\per\hour}$ per \SI{60}{\minute} \\
+Rapporto di mash $R$ & $\SI{3,5}{\liter\per\kilo\gram} \Rightarrow V_m = 3{,}5 \cdot 5{,}24 \approx \SI{18,3}{\liter}$ (arrotondato a \SI{18,5}{\liter}) \\
+Volume sparge & $V_{sp} = V_{tot} - V_m = 29{,}0 - 18{,}5 = \SI{10,5}{\liter}$ \\
 \bottomrule
 \end{tabularx}
 
@@ -111,19 +125,34 @@ Mash-out & \SI{78}{\celsius} & \SI{15}{\minute} \\
 \begin{tabularx}{\linewidth}{@{}lX@{}}
 \toprule
 Durata & \SI{60}{\minute} \\
-Volume post-bollitura & \textcolor{red}{TBD} \\
-Aggiunte & \textcolor{red}{TBD} \\
+Volume post-bollitura & \SI{20}{\liter} (obiettivo, prima del raffreddamento) \\
+Aggiunte & \SI{0}{\minute}: Bobek \SI{40}{\gram} (60 min) \\
+ & \SI{45}{\minute} dopo l'inizio: Hersbrucker \SI{15}{\gram} (15 min) \\
+ & \SI{50}{\minute} dopo l'inizio: arancia amara \SI{10}{\gram} (10 min) \\
+ & \SI{55}{\minute} dopo l'inizio: pepe \SI{5}{\gram} (5 min) \\
+ & Fine bollitura (flameout): Saaz \SI{25}{\gram}, steep \SI{10}{\minute} \\
 \bottomrule
 \end{tabularx}
 
 \subsubsection*{Fermentazione}
 \begin{tabularx}{\linewidth}{@{}lX@{}}
 \toprule
-Fase 1 & \textcolor{red}{TBD} \\
-Fase 2 & \textcolor{red}{TBD} \\
-Temperatura massima $T_f^{max}$ & \textcolor{red}{TBD} \\
-Durata totale & \textcolor{red}{TBD} \\
+Fase 1 & \SI{25}{\celsius} per 7 gg \\
+Fase 2 & \SI{21}{\celsius} per 7 gg \\
+Temperatura massima $T_f^{max}$ & \SI{25}{\celsius} (range lievito 18--\SI{28}{\celsius}) \\
+Durata totale & 14 gg \\
 Misurato & \textcolor{red}{TBD} \\
+\bottomrule
+\end{tabularx}
+
+\medskip
+\begin{tabularx}{\linewidth}{@{}clcX@{}}
+\toprule
+\# & Volume & Variante & Aggiunte \\
+\midrule
+1 & \SI{9}{\liter} & base & --- \\
+2 & \SI{4}{\liter} & IPA (dry hop) & dopo 7 gg di fermentazione, per 4 gg: Bobek \SI{1}{\gram}, Saaz \SI{1}{\gram}, Hersbrucker \SI{1}{\gram}, Tettnang \SI{1}{\gram} \\
+3 & \SI{4}{\liter} & miele & \SI{100}{\gram} miele millefiori sciolto in \SI{100}{\milli\liter} d'acqua, pastorizzato a \SI{70}{\celsius} per \SI{12}{\minute}, aggiunto da subito in fermentazione; $+7{,}25$ pt OG su carta (da misurare) \\
 \bottomrule
 \end{tabularx}
 
@@ -131,7 +160,7 @@ Misurato & \textcolor{red}{TBD} \\
 \begin{tabularx}{\linewidth}{@{}lX@{}}
 \toprule
 Volume CO$_2$ obiettivo $v_t$ & \SI{3,0}{\vol} \\
-CO$_2$ residua $v_r(T_f^{max})$ & \textcolor{red}{TBD} \\
+CO$_2$ residua $v_r(T_f^{max} = \SI{25}{\celsius})$ & \SI{0,76}{\vol} (formula del formulario) \\
 Soluzione & \textcolor{red}{TBD} \\
 Volume imbottigliato $V_b$ & \textcolor{red}{TBD} \\
 Dose & \textcolor{red}{TBD} \\
@@ -140,7 +169,8 @@ Priming & \textcolor{red}{TBD} \\
 \end{tabularx}
 
 % ---------------------------------------------------------------------
-\subsection*{Problemi e note per le prossime cotte}
+\subsection*{Note}
 \begin{itemize}
-  \item \textcolor{red}{TBD}
+  \item Variante miele: OG stimata $1{,}055 + 0{,}007 = 1{,}062$ (da misurare). ABV stimato prima del priming: $131{,}25 \cdot (1{,}062 - 1{,}005) \approx 7{,}5\,\%$ (se FG invariata).
+  \item Variante IPA: dry hop leggero (\SI{1}{\gram\per\liter} totale, mix Bobek/Saaz/Hersbrucker/Tettnang).
 \end{itemize}
