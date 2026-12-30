@@ -4,13 +4,13 @@
 
 \begin{tabularx}{\linewidth}{@{}lX@{}}
 \toprule
-Data cotta & 27/12/2026 \\
+Data cotta & 30/12/2026 \\
 Stile & Saison (BJCP 2021, 25B, p.~51) \\
 Parametri di stile & OG 1,048--1,065; FG 1,002--1,008; IBU 20--35; SRM 5--14 (pale); ABV 5,0--7,0\,\% (standard) \\
 Volume in fermentatore & \SI{17}{\liter} ($9 + 4 + \SI{4}{\liter}$) \\
 Imbottigliamento & \textcolor{red}{TBD} \\
-Efficienza & pianificata $\varepsilon = 0{,}70$; misurata $\varepsilon = \textcolor{red}{TBD}$ \\
-Costo ingredienti & \textcolor{red}{TBD} \\
+Efficienza & pianificata $\varepsilon = 0{,}70$; misurata $\varepsilon = 0{,}80$ \\
+Costo ingredienti & parziale 28,97\,\texteuro\ (esclusi pepe, miele, zucchero di priming, sanificante e bottiglie) \\
 Densimetro & nuovo strumento: $SG = SG_{letta} - 0{,}001$ (offset già applicato, come cotta \#2) \\
 \bottomrule
 \end{tabularx}
@@ -20,12 +20,12 @@ Densimetro & nuovo strumento: $SG = SG_{letta} - 0{,}001$ (offset già applicato
 \toprule
 Grandezza & Obiettivo & Misurato & Note \\
 \midrule
-$V_{pb}$ [\si{\liter}] & 20 & \textcolor{red}{TBD} & $V_{fer} + V_l$, con $V_l = \SI{3}{\liter}$ \\
-$OG$ & 1,055 & \textcolor{red}{TBD} & $GU_{pb} = 55$; $P_{tot} = 1100$ pt$\cdot$L \\
-$P_{tot}$ [pt$\cdot$L] & 1100 & \textcolor{red}{TBD} & $GU_{pb} \cdot V_{pb} = 55 \cdot 20$ \\
+$V_{pb}$ [\si{\liter}] & 20 & 20,5 & a freddo (circa \SI{26}{\celsius}) \\
+$OG$ & 1,055 & 1,059 & lettura 1,060 a \SI{22}{\celsius}, $+0{,}4$ pt di temperatura e $-1$ pt di densimetro. Pre-bollitura: 1,049 (lettura 1,046 a \SI{35}{\celsius}, $+4{,}3$ pt e $-1$ pt) \\
+$P_{tot}$ [pt$\cdot$L] & 1100 & 1210 & $GU_{pb} \cdot V_{pb} = 59 \cdot 20{,}5$ \\
 $FG$ & 1,005 & \textcolor{red}{TBD} & $A_{app} = 0{,}90$ (BE-134) \\
-$IBU$ & 32 & \textcolor{red}{TBD} & \\
-$ABV$ [\si{\percent}] & 6,6 & \textcolor{red}{TBD} & prima del priming; $ABV = 131{,}25\,(OG-FG) = 131{,}25 \cdot 0{,}050$ \\
+$IBU$ & 32 & $\approx 32$ & stima dalle masse effettive, non misura diretta \\
+$ABV$ [\si{\percent}] & 6,6 & $\approx 7{,}0$ & stima, prima del priming: $131{,}25\,(1{,}059 - 1{,}006)$, con FG calcolata $1{,}059 - 0{,}059 \cdot 0{,}90 \approx 1{,}006$; da ricalcolare con la FG misurata \\
 \bottomrule
 \end{tabularx}
 
@@ -37,13 +37,13 @@ $ABV$ [\si{\percent}] & 6,6 & \textcolor{red}{TBD} & prima del priming; $ABV = 1
 \toprule
 Malto & Massa [\si{\kilo\gram}] & \% \\
 \midrule
-Château Pilsner & 3,51 & 67,0 \\
-IREKS Pilsner & 0,65 & 12,4 \\
-Château Wheat Blanc & 0,60 & 11,5 \\
-Château Arôme & 0,30 & 5,7 \\
-Torrified Wheat (frumento non maltato) & 0,18 & 3,4 \\
+Château Pilsner & 3,243 & 64,4 \\
+IREKS Pilsner & 0,651 & 12,9 \\
+Château Wheat Blanc & 0,650 & 12,9 \\
+Château Arôme & 0,311 & 6,2 \\
+Torrified Wheat (frumento non maltato) & 0,181 & 3,6 \\
 \midrule
-Totale & 5,24 & 100,0 \\
+Totale & 5,036 & 100,0 \\
 \bottomrule
 \end{tabularx}
 
@@ -52,23 +52,23 @@ Totale & 5,24 & 100,0 \\
 \toprule
 Luppolo & Forma & $a$ [\si{\percent}] & Massa [\si{\gram}] & Aggiunta & $IBU_i$ \\
 \midrule
-Bobek & pellet & 4,2 & 40 & \SI{60}{\minute} & 25,8 \\
-Hersbrucker & pellet & 4,1 & 15 & \SI{15}{\minute} & 4,7 \\
-Saaz & pellet & 3,5 & 25 & +\SI{10}{\minute} dopo fine bollitura & 2,2 \\
+Bobek & pellet & 4,2 & 41 & \SI{60}{\minute} & 24,1 \\
+Hersbrucker & pellet & 4,1 & 18 & \SI{15}{\minute} & 5,2 \\
+Saaz & pellet & 3,5 & 29 & +\SI{10}{\minute} dopo fine bollitura & 2,8 \\
 \midrule
-Totale & & & 80 & & 32,7 \\
+Totale & & & 88 & & 32,1 \\
 \bottomrule
 \end{tabularx}
 
-\noindent IBU calcolati con $V_{pb} = \SI{20}{\liter}$, $C_g = 1{,}025$ (OG 1,055), utilizzi pellet $U = 0{,}30$ (60 min), $U = 0{,}15$ (15 min), $U \approx 0{,}05$ (10 min in steep post-bollitura).
+\noindent IBU calcolati con $V_{pb} = \SI{20,5}{\liter}$, $C_g = 1{,}045$ (OG 1,059), utilizzi pellet $U = 0{,}30$ (60 min), $U = 0{,}15$ (15 min), $U = 0{,}06$ (10 min in steep post-bollitura, riga 0--9 min della tabella del formulario).
 
 \subsubsection*{Altri ingredienti}
 \begin{tabularx}{\linewidth}{@{}Xcr@{}}
 \toprule
 Ingrediente & Aggiunta & Quantità [\si{\gram}] \\
 \midrule
-Arancia amara (buccia essiccata) & \SI{10}{\minute} & 10 \\
-Pepe & \SI{5}{\minute} & 5 \\
+Arancia amara (buccia essiccata) & \SI{10}{\minute} & 12 \\
+Pepe & \SI{5}{\minute} & 6 \\
 \bottomrule
 \end{tabularx}
 
@@ -108,6 +108,7 @@ Assorbimento trebbie & $\eta = \SI{1,125}{\liter\per\kilo\gram} \Rightarrow V_{a
 Evaporazione & $\sigma = \SI{3}{\liter\per\hour}$ per \SI{60}{\minute} \\
 Rapporto di mash $R$ & $\SI{3,5}{\liter\per\kilo\gram} \Rightarrow V_m = 3{,}5 \cdot 5{,}24 \approx \SI{18,3}{\liter}$ (arrotondato a \SI{18,5}{\liter}) \\
 Volume sparge & $V_{sp} = V_{tot} - V_m = 29{,}0 - 18{,}5 = \SI{10,5}{\liter}$ \\
+Bilancio misurato & Pre-bollitura circa \SI{25}{\liter} a \SI{100}{\celsius}, cioè $25 \cdot 0{,}962 \approx \SI{24,1}{\liter}$ a freddo. $\sigma = 24{,}1 - 20{,}5 \approx \SI{3,5}{\liter\per\hour}$. Con l'acqua pianificata (\SI{29}{\liter}): $V_{abs} = 29{,}0 - 24{,}1 = \SI{4,9}{\liter} \Rightarrow \eta \approx \SI{0,98}{\liter\per\kilo\gram}$ \\
 \bottomrule
 \end{tabularx}
 
@@ -125,18 +126,19 @@ Mash-out & \SI{78}{\celsius} & \SI{15}{\minute} \\
 \begin{tabularx}{\linewidth}{@{}lX@{}}
 \toprule
 Durata & \SI{60}{\minute} \\
-Volume post-bollitura & \SI{20}{\liter} (obiettivo, prima del raffreddamento) \\
-Aggiunte & \SI{0}{\minute}: Bobek \SI{40}{\gram} (60 min) \\
- & \SI{45}{\minute} dopo l'inizio: Hersbrucker \SI{15}{\gram} (15 min) \\
- & \SI{50}{\minute} dopo l'inizio: arancia amara \SI{10}{\gram} (10 min) \\
- & \SI{55}{\minute} dopo l'inizio: pepe \SI{5}{\gram} (5 min) \\
- & Fine bollitura (flameout): Saaz \SI{25}{\gram}, steep \SI{10}{\minute} \\
+Volume post-bollitura & \SI{20,5}{\liter} a freddo (misurato; obiettivo \SI{20}{\liter}) \\
+Aggiunte & \SI{0}{\minute}: Bobek \SI{41}{\gram} (60 min) \\
+ & \SI{45}{\minute} dopo l'inizio: Hersbrucker \SI{18}{\gram} (15 min) \\
+ & \SI{50}{\minute} dopo l'inizio: arancia amara \SI{12}{\gram} (10 min) \\
+ & \SI{55}{\minute} dopo l'inizio: pepe \SI{6}{\gram} (5 min) \\
+ & Fine bollitura (flameout): Saaz \SI{29}{\gram}, steep \SI{10}{\minute} \\
 \bottomrule
 \end{tabularx}
 
 \subsubsection*{Fermentazione}
 \begin{tabularx}{\linewidth}{@{}lX@{}}
 \toprule
+Inoculo & lievito inoculato a \SI{19}{\celsius}, poi messo subito a scaldare \\
 Fase 1 & \SI{25}{\celsius} per 7 gg \\
 Fase 2 & \SI{21}{\celsius} per 7 gg \\
 Temperatura massima $T_f^{max}$ & \SI{25}{\celsius} (range lievito 18--\SI{28}{\celsius}) \\
@@ -152,7 +154,7 @@ Misurato & \textcolor{red}{TBD} \\
 \midrule
 1 & \SI{9}{\liter} & base & --- \\
 2 & \SI{4}{\liter} & IPA (dry hop) & dopo 7 gg di fermentazione, per 4 gg: Bobek \SI{1}{\gram}, Saaz \SI{1}{\gram}, Hersbrucker \SI{1}{\gram}, Tettnang \SI{1}{\gram} \\
-3 & \SI{4}{\liter} & miele & \SI{100}{\gram} miele millefiori sciolto in \SI{100}{\milli\liter} d'acqua, pastorizzato a \SI{70}{\celsius} per \SI{12}{\minute}, aggiunto da subito in fermentazione; $+7{,}25$ pt OG su carta (da misurare) \\
+3 & \SI{4}{\liter} & miele & \SI{110}{\gram} miele millefiori sciolto in \SI{100}{\milli\liter} d'acqua, pastorizzato a \SI{70}{\celsius} per \SI{12}{\minute}, aggiunto da subito in fermentazione; circa $+5$ pt OG netti della diluizione (stima) \\
 \bottomrule
 \end{tabularx}
 
@@ -171,6 +173,7 @@ Priming & \textcolor{red}{TBD} \\
 % ---------------------------------------------------------------------
 \subsection*{Note}
 \begin{itemize}
-  \item Variante miele: OG stimata $1{,}055 + 0{,}007 = 1{,}062$ (da misurare). ABV stimato prima del priming: $131{,}25 \cdot (1{,}062 - 1{,}005) \approx 7{,}5\,\%$ (se FG invariata).
+  \item Variante miele: OG stimata $\approx 1{,}064$, con \SI{4}{\liter} di mosto a 1,059 più la soluzione (circa \SI{0,18}{\liter}). FG calcolata $\approx 1{,}006$ ($A_{app} = 0{,}90$), ABV stimato prima del priming: $131{,}25 \cdot (1{,}064 - 1{,}006) \approx 7{,}6\,\%$.
+  \item Base e IPA: ABV stimato $\approx 7{,}0\,\%$, al limite superiore della versione standard. Con il priming ($c_s \approx \SI{8,6}{\gram\per\liter}$ per \SI{3,0}{\vol}, $\Delta ABV_p = 0{,}0648\, c_s \approx 0{,}6\,\%$): base e IPA $\approx 7{,}5\,\%$, miele $\approx 8{,}2\,\%$.
   \item Variante IPA: dry hop leggero (\SI{1}{\gram\per\liter} totale, mix Bobek/Saaz/Hersbrucker/Tettnang).
 \end{itemize}

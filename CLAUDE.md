@@ -8,7 +8,7 @@ Personal homebrewing logbook ("Quaderno di birrificazione", brewery "Bagna Naso"
 
 ## Build
 
-No build script, Makefile, or CI is committed. LaTeX is not installed on the machine where this was written, so the commands below are the standard ones for this document, not verified against the repo:
+No build script, Makefile, or CI is committed. `latexmk` and `pdflatex` are installed (`/Library/TeX/texbin`) and the `latexmk` command below has been verified:
 
 - Compile from `quaderno/` (the `\input` paths are relative to it): `latexmk -pdf main.tex`. `quaderno/.latexmkrc` sets `$out_dir = 'build'` and `$jobname = 'quaderno'`, so the output is `quaderno/build/quaderno.pdf`; only that PDF is tracked, the other files in `build/` are git-ignored. Without latexmk, run `pdflatex -output-directory=build -jobname=quaderno main.tex` twice so the table of contents resolves.
 - Packages required: babel `italian`, siunitx (with `DeclareSIUnit` for `\pt`, `\vol`, `\cell`, `\IBU`), booktabs, tabularx, caption, float, amsmath.
